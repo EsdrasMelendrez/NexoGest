@@ -1,0 +1,13 @@
+<resources>
+ <style name="Base.Theme.App_movil_04" parent="Theme.Material3.DayNight.NoActionBar">
+ <item name="colorPrimary">@color/ng_primary</item><item name="colorOnPrimary">@color/ng_onprimary</item>
+ <item name="colorPrimaryContainer">@color/ng_soft</item><item name="colorOnPrimaryContainer">@color/ng_text</item>
+ <item name="colorSurface">@color/ng_surface</item><item name="colorOnSurface">@color/ng_text</item>
+ <item name="colorOnSurfaceVariant">@color/ng_muted</item><item name="colorOutline">@color/ng_line</item>
+ <item name="colorSecondary">@color/ng_primary</item><item name="colorError">@color/ng_danger</item>
+ <item name="android:colorBackground">@color/ng_bg</item><item name="android:windowBackground">@color/ng_bg</item>
+ <item name="android:textColorPrimary">@color/ng_text</item><item name="android:textColorSecondary">@color/ng_muted</item>
+ <item name="android:fontFamily">sans</item><item name="materialButtonStyle">@style/NexoButton</item>
+ <item name="textInputStyle">@style/NexoInput</item>
+ </style><style name="Theme.App_movil_04" parent="Base.Theme.App_movil_04" />
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="NexoGest" default="default" basedir=".">
+    <description>Compilación de NexoGest para NetBeans y Apache Ant.</description>
+    <import file="nbproject/build-impl.xml"/>
+    <target name="verificar" depends="compile" description="Ejecuta pruebas locales sin la API real">
+        <mkdir dir="${build.test.classes.dir}"/>
+        <javac srcdir="${test.src.dir}" destdir="${build.test.classes.dir}"
+               encoding="UTF-8" source="${javac.source}" target="${javac.target}"
+               includeantruntime="false">
+            <classpath path="${javac.classpath}:${build.classes.dir}"/>
+        </javac>
+        <java classname="nexogest.Verificacion" fork="true" failonerror="true">
+            <classpath path="${javac.classpath}:${build.classes.dir}:${build.test.classes.dir}"/>
+            <jvmarg value="-Djava.awt.headless=true"/>
+            <jvmarg value="-Djava.util.prefs.userRoot=${build.dir}/test-preferences"/>
+        </java>
+    </target>
+</project>

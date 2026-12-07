@@ -1,0 +1,534 @@
+<Form version="1.9" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JPanelFormInfo">
+  <Properties>
+    <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+      <Color red="f5" green="f7" blue="fb" type="rgb" />
+    </Property>
+  </Properties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="1" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="102" attributes="0">
+        <EmptySpace min="24" pref="24" max="24" attributes="0" />
+        <Group type="103" attributes="0" groupAlignment="0">
+          <Component id="lblTitulo" min="0" pref="1000" max="32767" attributes="0" />
+          <Group type="102" attributes="0">
+            <Component id="pProductos" min="220" pref="460" max="32767" attributes="0" />
+            <EmptySpace min="20" pref="20" max="20" attributes="0" />
+            <Component id="pClientes" min="220" pref="460" max="32767" attributes="0" />
+          </Group>
+          <Group type="102" attributes="0">
+            <Component id="pVendedores" min="220" pref="460" max="32767" attributes="0" />
+            <EmptySpace min="20" pref="20" max="20" attributes="0" />
+            <Component id="pSucursales" min="220" pref="460" max="32767" attributes="0" />
+          </Group>
+          <Component id="pVentas" min="0" pref="1000" max="32767" attributes="0" />
+        </Group>
+        <EmptySpace min="24" pref="24" max="24" attributes="0" />
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="102" attributes="0">
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        <Component id="lblTitulo" min="-2" pref="44" max="-2" attributes="0" />
+        <EmptySpace min="20" pref="20" max="20" attributes="0" />
+        <Group type="103" attributes="0" groupAlignment="0">
+          <Component id="pProductos" min="-2" pref="-1" max="-2" attributes="0" />
+          <Component id="pClientes" min="-2" pref="-1" max="-2" attributes="0" />
+        </Group>
+        <EmptySpace min="16" pref="16" max="16" attributes="0" />
+        <Group type="103" attributes="0" groupAlignment="0">
+          <Component id="pVendedores" min="-2" pref="-1" max="-2" attributes="0" />
+          <Component id="pSucursales" min="-2" pref="-1" max="-2" attributes="0" />
+        </Group>
+        <EmptySpace min="16" pref="16" max="16" attributes="0" />
+        <Component id="pVentas" min="-2" pref="-1" max="-2" attributes="0" />
+        <EmptySpace min="0" pref="0" max="32767" attributes="0" />
+        <EmptySpace min="28" pref="28" max="28" attributes="0" />
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblTitulo">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Menú principal de Gestión" />
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="1e" green="29" blue="3b" type="rgb" />
+        </Property>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" style="1" size="22" />
+        </Property>
+        <Property name="horizontalAlignment" type="int" value="0" />
+        <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+          <Image iconType="3" name="/nexogest/recursos/imagenes/inicio.png" />
+        </Property>
+        <Property name="iconTextGap" type="int" value="12" />
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+    </Component>
+    <Container class="javax.swing.JPanel" name="pProductos">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Component id="lblProductos" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="descProductos" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="btnProductos" min="0" pref="360" max="32767" attributes="0" />
+            </Group>
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="102" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Component id="lblProductos" min="-2" pref="40" max="-2" attributes="0" />
+            <EmptySpace min="6" pref="6" max="6" attributes="0" />
+            <Component id="descProductos" min="-2" pref="24" max="-2" attributes="0" />
+            <EmptySpace min="12" pref="12" max="12" attributes="0" />
+            <Component id="btnProductos" min="-2" pref="36" max="-2" attributes="0" />
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblProductos">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Productos" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="22" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/nexogest/recursos/imagenes/productos.png" />
+            </Property>
+            <Property name="iconTextGap" type="int" value="12" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JLabel" name="descProductos">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Precios, existencias y catálogo" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="0" size="13" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnProductos">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Abrir productos" />
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="25" green="63" blue="eb" type="rgb" />
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="ff" green="ff" blue="ff" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="13" />
+            </Property>
+            <Property name="opaque" type="boolean" value="true" />
+            <Property name="focusPainted" type="boolean" value="false" />
+            <Property name="borderPainted" type="boolean" value="false" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pClientes">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Component id="lblClientes" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="descClientes" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="btnClientes" min="0" pref="360" max="32767" attributes="0" />
+            </Group>
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="102" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Component id="lblClientes" min="-2" pref="40" max="-2" attributes="0" />
+            <EmptySpace min="6" pref="6" max="6" attributes="0" />
+            <Component id="descClientes" min="-2" pref="24" max="-2" attributes="0" />
+            <EmptySpace min="12" pref="12" max="12" attributes="0" />
+            <Component id="btnClientes" min="-2" pref="36" max="-2" attributes="0" />
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblClientes">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Clientes" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="22" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/nexogest/recursos/imagenes/clientes.png" />
+            </Property>
+            <Property name="iconTextGap" type="int" value="12" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JLabel" name="descClientes">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Datos y contacto de clientes" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="0" size="13" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnClientes">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Abrir clientes" />
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="25" green="63" blue="eb" type="rgb" />
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="ff" green="ff" blue="ff" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="13" />
+            </Property>
+            <Property name="opaque" type="boolean" value="true" />
+            <Property name="focusPainted" type="boolean" value="false" />
+            <Property name="borderPainted" type="boolean" value="false" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pVendedores">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Component id="lblVendedores" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="descVendedores" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="btnVendedores" min="0" pref="360" max="32767" attributes="0" />
+            </Group>
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="102" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Component id="lblVendedores" min="-2" pref="40" max="-2" attributes="0" />
+            <EmptySpace min="6" pref="6" max="6" attributes="0" />
+            <Component id="descVendedores" min="-2" pref="24" max="-2" attributes="0" />
+            <EmptySpace min="12" pref="12" max="12" attributes="0" />
+            <Component id="btnVendedores" min="-2" pref="36" max="-2" attributes="0" />
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblVendedores">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Vendedores" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="22" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/nexogest/recursos/imagenes/vendedores.png" />
+            </Property>
+            <Property name="iconTextGap" type="int" value="12" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JLabel" name="descVendedores">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Equipo y sucursal asignada" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="0" size="13" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnVendedores">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Abrir vendedores" />
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="25" green="63" blue="eb" type="rgb" />
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="ff" green="ff" blue="ff" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="13" />
+            </Property>
+            <Property name="opaque" type="boolean" value="true" />
+            <Property name="focusPainted" type="boolean" value="false" />
+            <Property name="borderPainted" type="boolean" value="false" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pSucursales">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Component id="lblSucursales" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="descSucursales" min="0" pref="360" max="32767" attributes="0" />
+              <Component id="btnSucursales" min="0" pref="360" max="32767" attributes="0" />
+            </Group>
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="102" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Component id="lblSucursales" min="-2" pref="40" max="-2" attributes="0" />
+            <EmptySpace min="6" pref="6" max="6" attributes="0" />
+            <Component id="descSucursales" min="-2" pref="24" max="-2" attributes="0" />
+            <EmptySpace min="12" pref="12" max="12" attributes="0" />
+            <Component id="btnSucursales" min="-2" pref="36" max="-2" attributes="0" />
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblSucursales">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Sucursales" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="22" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/nexogest/recursos/imagenes/sucursales.png" />
+            </Property>
+            <Property name="iconTextGap" type="int" value="12" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JLabel" name="descSucursales">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Ubicaciones y teléfonos" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="0" size="13" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="0" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnSucursales">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Abrir sucursales" />
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="25" green="63" blue="eb" type="rgb" />
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="ff" green="ff" blue="ff" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="13" />
+            </Property>
+            <Property name="opaque" type="boolean" value="true" />
+            <Property name="focusPainted" type="boolean" value="false" />
+            <Property name="borderPainted" type="boolean" value="false" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Container class="javax.swing.JPanel" name="pVentas">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color red="ff" green="ff" blue="ff" type="rgb" />
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+      </AuxValues>
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="102" attributes="0">
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Component id="lblVentas" min="0" pref="600" max="32767" attributes="0" />
+              <Component id="descVentas" min="0" pref="600" max="32767" attributes="0" />
+            </Group>
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+            <Component id="btnVentas" min="-2" pref="210" max="-2" attributes="0" />
+            <EmptySpace min="24" pref="24" max="24" attributes="0" />
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="102" attributes="0">
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+            <Group type="103" attributes="0" groupAlignment="0">
+              <Group type="102" attributes="0">
+                <Component id="lblVentas" min="-2" pref="40" max="-2" attributes="0" />
+                <EmptySpace min="6" pref="6" max="6" attributes="0" />
+                <Component id="descVentas" min="-2" pref="24" max="-2" attributes="0" />
+              </Group>
+              <Group type="102" attributes="0">
+                <EmptySpace min="17" pref="17" max="17" attributes="0" />
+                <Component id="btnVentas" min="-2" pref="36" max="-2" attributes="0" />
+              </Group>
+            </Group>
+            <EmptySpace min="16" pref="16" max="16" attributes="0" />
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Component class="javax.swing.JLabel" name="lblVentas">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Ventas" />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="22" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="2" />
+            <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
+              <Image iconType="3" name="/nexogest/recursos/imagenes/ventas.png" />
+            </Property>
+            <Property name="iconTextGap" type="int" value="12" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JLabel" name="descVentas">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Registra productos, cantidades y pagos. Consulta el historial." />
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="1e" green="29" blue="3b" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="0" size="13" />
+            </Property>
+            <Property name="horizontalAlignment" type="int" value="2" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+        <Component class="javax.swing.JButton" name="btnVentas">
+          <Properties>
+            <Property name="text" type="java.lang.String" value="Abrir ventas" />
+            <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="25" green="63" blue="eb" type="rgb" />
+            </Property>
+            <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+              <Color red="ff" green="ff" blue="ff" type="rgb" />
+            </Property>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Segoe UI" style="1" size="13" />
+            </Property>
+            <Property name="opaque" type="boolean" value="true" />
+            <Property name="focusPainted" type="boolean" value="false" />
+            <Property name="borderPainted" type="boolean" value="false" />
+          </Properties>
+          <AuxValues>
+            <AuxValue name="JavaCodeGenerator_VariableModifier" type="java.lang.Integer" value="1" />
+          </AuxValues>
+        </Component>
+      </SubComponents>
+    </Container>
+  </SubComponents>
+</Form>

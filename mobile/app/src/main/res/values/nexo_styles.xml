@@ -1,0 +1,4 @@
+<resources>
+<style name="NexoButton" parent="Widget.Material3.Button"><item name="cornerRadius">12dp</item><item name="android:textAllCaps">false</item><item name="android:textSize">14sp</item><item name="android:minHeight">52dp</item><item name="android:insetTop">4dp</item><item name="android:insetBottom">4dp</item><item name="android:paddingLeft">12dp</item><item name="android:paddingRight">12dp</item></style>
+<style name="NexoInput" parent="Widget.Material3.TextInputLayout.OutlinedBox"><item name="boxCornerRadiusTopStart">12dp</item><item name="boxCornerRadiusTopEnd">12dp</item><item name="boxCornerRadiusBottomStart">12dp</item><item name="boxCornerRadiusBottomEnd">12dp</item><item name="boxBackgroundColor">@color/ng_input</item></style>
+</resources>
