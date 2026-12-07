@@ -59,6 +59,11 @@ flowchart TD
 
 See [setup instructions](docs/setup.md). The project runs locally and has not been deployed to production. Use a fresh test database and synthetic data only.
 
+## Technical documentation
+
+- [REST API reference](docs/API.md)
+- [Database and entity-relationship diagram](docs/DATABASE.md)
+
 ## Scope and limitations
 
 This is a learning project, not a production-ready POS. API routes do not enforce session authentication or authorization; local debug HTTP and permissive CORS are not suitable for public deployment. Do not expose the API to the internet. Full integration and Android builds must be verified in the target environment.

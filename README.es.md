@@ -59,6 +59,11 @@ flowchart TD
 
 Consulta la [guía de ejecución](docs/setup.md). El sistema se ejecuta localmente y no se ha desplegado en producción. Utiliza una base de pruebas nueva y datos ficticios.
 
+## Documentación técnica
+
+- [API REST](docs/API.es.md)
+- [Base de datos y diagrama entidad-relación](docs/DATABASE.es.md)
+
 ## Alcance y limitaciones
 
 Proyecto de aprendizaje, no apto para producción. Las rutas de la API no exigen autenticación de sesión ni autorización; HTTP de depuración y CORS permisivo no son adecuados para despliegues públicos. No expongas la API a Internet. La integración completa y la compilación Android deben verificarse en el entorno de destino.
