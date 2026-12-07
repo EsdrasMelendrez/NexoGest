@@ -1,8 +1,30 @@
-# NexoGest
+<p align="center"><img src="assets/logo.png" width="100" alt="NexoGest logo"></p>
+<h1 align="center">NexoGest</h1>
+<p align="center">Sistema de gestión y punto de venta multiplataforma</p>
 
-[English](README.md)
+[English](README.md) · **Español**
 
-Proyecto académico individual de gestión y punto de venta desarrollado durante mis estudios de Ingeniería en Sistemas. Integra aplicaciones de escritorio y Android mediante una API REST y una base de datos relacional. Se enfoca en lógica de programación, reglas de negocio, integración de sistemas y aprendizaje de nuevas tecnologías, con asistencia de IA durante el desarrollo.
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-SQL-4479A1?style=flat-square) ![Architecture](https://img.shields.io/badge/Architecture-MVC-6941C6?style=flat-square) ![API](https://img.shields.io/badge/API-REST-555555?style=flat-square)
+
+Proyecto académico individual de gestión y punto de venta desarrollado durante mis estudios de Ingeniería en Sistemas. Integra aplicaciones de escritorio y Android mediante una API REST y una base de datos relacional. Se enfoca en lógica de programación, reglas de negocio, integración de sistemas y aprendizaje de nuevas tecnologías.
+
+## Demostración del proyecto
+
+Demostración académica de la versión original, grabada en un entorno local.
+
+[![Demostración del proyecto](assets/thumbnail.jpg)](https://youtu.be/UADq3pzT7dM)
+
+[Ver video en YouTube](https://youtu.be/UADq3pzT7dM)
+
+## Capturas de las aplicaciones
+
+### Escritorio
+
+<p align="center"><img src="assets/screenshots/desktop-login.png" width="34%" alt="Desktop login"> <img src="assets/screenshots/desktop-menu.png" width="62%" alt="Desktop menu"></p>
+
+### Aplicación móvil
+
+<p align="center"><img src="assets/screenshots/mobile-login.png" width="28%" alt="Android login"> <img src="assets/screenshots/mobile-menu.png" width="28%" alt="Android menu"></p>
 
 ## Funcionalidades
 
@@ -25,6 +47,8 @@ flowchart TD
 
 ## Estructura
 
+- `assets/`: recursos visuales y capturas.
+
 - `desktop/`: proyecto NetBeans con Ant, código fuente y verificaciones.
 - `mobile/`: proyecto Android Studio y Gradle wrapper.
 - `backend/`: API REST, scripts y pruebas.
@@ -41,4 +65,4 @@ Proyecto de aprendizaje, no apto para producción. Las rutas de la API no exigen
 
 ## Autor
 
-Esdras Melendrez — proyecto académico individual.
+[Esdras Melendrez](https://www.linkedin.com/in/esdrasmelendrez) — proyecto académico individual.

@@ -1,8 +1,30 @@
-# NexoGest
+<p align="center"><img src="assets/logo.png" width="100" alt="NexoGest logo"></p>
+<h1 align="center">NexoGest</h1>
+<p align="center">Multiplatform point-of-sale and management system</p>
 
-[Español](README.es.md)
+**English** · [Español](README.es.md)
 
-Individual academic point-of-sale and management system developed during my Systems Engineering studies. The project integrates desktop and Android clients with a shared REST API and relational database. It focuses on programming logic, business rules, system integration and learning new technologies, with AI-assisted development.
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-Android-7F52FF?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-SQL-4479A1?style=flat-square) ![Architecture](https://img.shields.io/badge/Architecture-MVC-6941C6?style=flat-square) ![API](https://img.shields.io/badge/API-REST-555555?style=flat-square)
+
+Individual academic point-of-sale and management system developed during my Systems Engineering studies. The project integrates desktop and Android clients with a shared REST API and relational database. It focuses on programming logic, business rules, system integration and learning new technologies.
+
+## Project demonstration
+
+Academic demonstration of the original version, recorded in a local environment.
+
+[![Project demonstration](assets/thumbnail.jpg)](https://youtu.be/UADq3pzT7dM)
+
+[Watch on YouTube](https://youtu.be/UADq3pzT7dM)
+
+## Application screenshots
+
+### Desktop
+
+<p align="center"><img src="assets/screenshots/desktop-login.png" width="34%" alt="Desktop login"> <img src="assets/screenshots/desktop-menu.png" width="62%" alt="Desktop menu"></p>
+
+### Mobile application
+
+<p align="center"><img src="assets/screenshots/mobile-login.png" width="28%" alt="Android login"> <img src="assets/screenshots/mobile-menu.png" width="28%" alt="Android menu"></p>
 
 ## Features
 
@@ -25,6 +47,8 @@ flowchart TD
 
 ## Repository structure
 
+- `assets/`: branding and application screenshots.
+
 - `desktop/`: NetBeans Ant project, source and verification code.
 - `mobile/`: Android Studio project and Gradle wrapper.
 - `backend/`: REST API, scripts and tests.
@@ -41,4 +65,4 @@ This is a learning project, not a production-ready POS. API routes do not enforc
 
 ## Author
 
-Esdras Melendrez — individual academic project.
+[Esdras Melendrez](https://www.linkedin.com/in/esdrasmelendrez) — individual academic project.
